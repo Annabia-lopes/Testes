@@ -1,0 +1,12 @@
+{
+  "name": "quiz_semana_biblia",
+  "version": "1.0.0",
+  "description": "Um quiz interativo e responsivo para testar conhecimentos sobre a Bíblia, com suporte para equipes de crianças e adultos.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
